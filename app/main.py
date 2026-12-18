@@ -40,6 +40,8 @@ app.add_middleware(
 )
 
 
+@app.head("/")
+@app.head("/health")
 @app.get("/")
 @app.get("/health")
 async def health():
